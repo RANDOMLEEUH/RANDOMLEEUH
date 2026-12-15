@@ -1,13 +1,13 @@
 
 <img align="right" width="479" height="710" alt="Medkit_stare" src="https://github.com/user-attachments/assets/1b9fd41a-f527-4d64-bf82-c22e1b7b8032" />
 
-> $\text{\color{#FF7CBB} it's good seeing you. }$
+> $\text{\color{#93ffd0} it's good seeing you. }$
 
-> please c+h with me, i adore the company .<br> i dont mind anything shipping related , <br> anyone can int.
+> $\text{\color{#93ffd0} please c+h with me, i adore the company .<br> i dont mind anything shipping related , <br> anyone can int. }$
 
-> please check my prn.cc for further things , <br> if i am under your DNI list, i will block you. 
+> $\text{\color{#93ffd0} please check my prn.cc for further things , <br> if i am under your DNI list, i will block you. 
 
-> thnk you for reading , please take care of yourself.
+> $\text{\color{#93ffd0} thnk you for reading , please take care of yourself.
 
 <br>
 <img width="236" height="51" alt="f867ec7621aae34d3a4ba8bba53c7f12" src="https://github.com/user-attachments/assets/b719290a-d0e8-40e7-be7d-ba1782dec7e8" />
