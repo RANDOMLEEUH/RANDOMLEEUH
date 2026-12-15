@@ -9,7 +9,7 @@
 
 > $\text{\color{#93ffd0} please check my prn.cc for further things , }$ <br> $\text{\color{#dbfff4} if i am under your DNI list, i will block you. }$
 
-> $\text{\color{#93ffd0} thnk you for reading , please take care of yourself. }$
+> $\text{\color{#93ffd0} thank you for reading , please take care of yourself. }$
 
 <br>
 <img width="236" height="51" alt="f867ec7621aae34d3a4ba8bba53c7f12" src="https://github.com/user-attachments/assets/b719290a-d0e8-40e7-be7d-ba1782dec7e8" />
