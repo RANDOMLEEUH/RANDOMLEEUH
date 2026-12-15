@@ -1,9 +1,13 @@
-> $\text{\color{#FFE7E0}  ⁰¹ ੭﹕﹒  This is a Stub . Dont mind it !!   }$ <br> $\text{\color{#FFB4C9}     Check out my PRN.CC , if you will !   }$
 
+<img align="right" width="479" height="710" alt="Medkit_stare" src="https://github.com/user-attachments/assets/1b9fd41a-f527-4d64-bf82-c22e1b7b8032" />
 
-> $\text{\color{#FF3F9C}   ⁰² ꒱ feel very free to c*h ! (cuddle + hide )   }$ <br> $\text{\color{#FF7CBB}      　꒰ঌ 　◞   ྀི  i DON'T mind anything dynamic, or ship related !   }$ <br> $\text{\color{#FFB4C9}   ꒱  im very often offtab or doing stuff , but youre free to W2I !   }$
+> $\text{\color{#FF7CBB} it's good seeing you. }$
 
-> $\text{\color{#FF7CBB}     ⁰³ ⊱  ۫ ׅ   heavy subspace Fictionkin , ◡◡  kindoubles int freely  !   }$ <br>  $\text{\color{#FF3F9C}     　　　◞　if i am under your DNI list, i won't hesitate to block !　⊱  ۫ ׅ   }$
+> please c+h with me, i adore the company .<br> i dont mind anything shipping related , <br> anyone can int.
+
+> please check my prn.cc for further things , <br> if i am under your DNI list, i will block you. 
+
+> thnk you for reading , please take care of yourself.
 
 <br>
 <img width="236" height="51" alt="f867ec7621aae34d3a4ba8bba53c7f12" src="https://github.com/user-attachments/assets/b719290a-d0e8-40e7-be7d-ba1782dec7e8" />
