@@ -39,7 +39,9 @@ $\text{\color{#FFB4C9}  ᭝ ᨳଓ ՟   }$
 
 
 <div align="left">
-<sub> stamps by @craterdustcapital on tublr find themmm
 
 
-artist by @/leeriar on <a href="[https://myneptunecorner.straw.page](https://x.com/Leeriar/status/2127526895424057809?a=urpKxXjTuUq_pe-5_w8&s=20)" target="_blank">X </a> $\text{\color{#93ffd0} . }$ 
+phighting stamps created by @/craterdustcapital <a href="https://craterdustcapital.tumblr.com/stamps" target="_blank">tumblr </a> 
+
+
+artist by @/leeriar on <a href="[https://myneptunecorner.straw.page](https://x.com/Leeriar/status/2127526895424057809?a=urpKxXjTuUq_pe-5_w8&s=20)" target="_blank">X </a>
