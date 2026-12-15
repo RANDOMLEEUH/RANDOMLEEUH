@@ -4,11 +4,10 @@
 > $\text{\color{#93ffd0} it's good seeing you. }$
 
 > $\text{\color{#93ffd0} please c+h with me, i adore the company . }$ 
-<br> 
-$\text{\color{#93ffd0} i dont mind anything shipping related , }$ 
-<br> anyone can int. 
+<br> $\text{\color{#dbfff4} i dont mind anything shipping related , }$ 
+<br> $\text{\color{#93ffd0} anyone can int. }$ 
 
-> $\text{\color{#93ffd0} please check my prn.cc for further things , }$ <br> $\text{\color{#93ffd0} if i am under your DNI list, i will block you. }$
+> $\text{\color{#93ffd0} please check my prn.cc for further things , }$ <br> $\text{\color{#dbfff4} if i am under your DNI list, i will block you. }$
 
 > $\text{\color{#93ffd0} thnk you for reading , please take care of yourself. }$
 
@@ -36,8 +35,11 @@ $\text{\color{#FFB4C9}  ᭝ ᨳଓ ՟   }$
 <br><br><br><br><br>
 
 <div align="center">
-<img width="1016" height="904" alt="image" src="https://github.com/user-attachments/assets/69c6b613-0b03-405c-98ee-7759f6e30df0" />
+<img width="1922" height="1785" alt="HYZ-b4BX0AAyGDg" src="https://github.com/user-attachments/assets/fa64a273-b645-4b9a-bf87-faaa7d29e5b5" />
 
 
 <div align="left">
 <sub> stamps by @craterdustcapital on tublr find themmm
+
+
+artist by @/leeriar on <a href="[https://myneptunecorner.straw.page](https://x.com/Leeriar/status/2127526895424057809?a=urpKxXjTuUq_pe-5_w8&s=20)" target="_blank">X </a> $\text{\color{#93ffd0} . }$ 
